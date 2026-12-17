@@ -150,11 +150,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797294600,
-        "narHash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4=",
+        "lastModified": 1797468427,
+        "narHash": "sha256-HVb6hf9ZKZqFM4t+FsRSGw7o5kDUiDBu3b0m8f62pRc=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
+        "rev": "6243c96409db44b509eb82bd0fefb04944c30bea",
         "type": "github"
       },
       "original": {
@@ -232,7 +232,7 @@
       "locked": {
         "lastModified": 1797286804,
         "narHash": "sha256-8UCA6jZQhuk+7ikPsGF16PQnuSCjqpGvkctO2bS37Ys=",
-        "ref": "HEAD",
+        "ref": "refs/heads/master",
         "rev": "63df4301d94b939a851131ba574e2b2a37494f38",
         "shallow": true,
         "type": "git",
@@ -247,10 +247,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797286804,
-        "narHash": "sha256-8UCA6jZQhuk+7ikPsGF16PQnuSCjqpGvkctO2bS37Ys=",
+        "lastModified": 1797435583,
+        "narHash": "sha256-WQlNNb+HuQiaAIW0AnA4IAbHYma6zhZy5MmtvCfJa/I=",
         "ref": "nixos-unstable-small",
-        "rev": "63df4301d94b939a851131ba574e2b2a37494f38",
+        "rev": "b87e3e77ad1906fff9d492fce06ff242b50f696a",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
